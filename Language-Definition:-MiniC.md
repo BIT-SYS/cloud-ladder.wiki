@@ -22,5 +22,7 @@
 ### float to int
 ### int to string
 ### string to int
+`string str = "I am a string!"`
 `int i = (int)str`
+
 ## Libraries
