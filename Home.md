@@ -1,23 +1,36 @@
 # Build a Compiler in 30 Days
 
 ## Section 1: Preliminaries
+### Day 1: Language Introduction
+### Day 2: Compiler Introduction
+### Day 3: GCC Running & Observation
 
-## Section 1: Front End
-### Day 0: Compiler Introduction
-### Day 0: Language Introduction
-### Day 2: Language Definition
-### Day 2: ANTLR Introduction
-### Day 2: Preprocessing
-### Day 3: Scanner & Parser
-### Day 4: Scanner & Parser
-### Day 5: Semantic Analysis
+## Section 2: Front End
+### Day 4: Language Definition
+### Day 5: ANTLR Introduction
+### Day 6: Preprocessing
+### Day 7: Scanning & Parsing
+### Day 8: Scanning & Parsing
+### Day 9: Scanning & Parsing
+### Day 10: Semantic Analysis
 
-## Section 2: Back End
-### Day 6: IR Generation
-### Day 7: Instruction Selection
-### Day 8: Register Allocation
-### Day 9: Target Code Generation
-### Day XX: Basic Optimization
+## Section 3: Back End
+### Day 11: IR Representation
+### Day 12: IR Generation
+### Day 13: IR Generation
+### Day 14: Instruction Selection
+### Day 15: Register Allocation
+### Day 16: Target Code Generation
 
-### Day XX: Runtime Input & Output
-### Day XX: Runtime 
+##Section 4: Runtime
+### Day XX: I/O Implementation
+### Day XX: Memory Management 
+### Day XX: Exception Handling
+### Day XX: xxx
+
+## Section 5: Optimization
+### Day XX: Optimization Introduction
+### Day XX: Control Flow Analysis
+### Day XX: Data Flow Analysis
+
+
