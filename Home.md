@@ -1,4 +1,4 @@
-# Welcome to the 30-day-compiler wiki!
+# Build a Compiler in 30 Days
 
 ## Section 1: Preliminaries
 
