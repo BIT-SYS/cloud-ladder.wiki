@@ -1,13 +1,18 @@
+# First Programming Language for Youngsters
+
 ## Keywords
-### int/uint
-### float
+
+## Data types
+### number 
+Include integers and decimal numbers.
 ### string
+Include chars and strings insides double quotes.
 
 ## Operators
-### +/-/*//
-### =
-### %
-### X
+### Number operators: +, -, *, / , %, >, <, >=, <=, ==
+### String operators: +, <, >, =
+### Logical operators: and, or, not
+### Others: =
 
 ## Statements
 ### if...then...endif
@@ -18,16 +23,18 @@
 ### 
 
 ## Type conversion
-### int to float
-
-### float to int
-
-### int to string
-`int i = 5`  
+### number to string
+`number i = 5`  
 `string str = (string)i`
 
-### string to int
+### string to number
 `string str = "I am a string!"`  
-`int i = (int)str`
+`number i = (number)str`
+
+## Composite Types
+### list
+### set
+### stack
+### dict
 
 ## Libraries
