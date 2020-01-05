@@ -3,9 +3,9 @@
 ## Keywords
 
 ## Data types
-### number 
+### number/num
 Include integers and decimal numbers.
-### string
+### string/str
 Include chars and strings insides double quotes.
 
 ## Operators
