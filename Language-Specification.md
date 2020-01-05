@@ -1,4 +1,4 @@
-# First Programming Language for Youngsters
+# BIT: First Programming Language for Youngsters
 
 ## Keywords
 
