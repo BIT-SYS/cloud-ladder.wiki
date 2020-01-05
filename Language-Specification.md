@@ -15,10 +15,11 @@ Include chars and strings insides double quotes.
 ### Others: =
 
 ## Statements
-### if...then...endif
-### if...then...else...endif
-### if...elseif...else...endif
-### for each ... in ...
+### if(...){...}
+### if(...){...}else{...}
+### if(...){...}ef(...){...}else{...}
+
+### fe ... in ...
 ### while ...
 ### 
 
