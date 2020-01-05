@@ -35,7 +35,7 @@ Include chars and strings insides double quotes.
 ## Composite Types
 ### list
 ### set
+### map
 ### stack
-### dict
 
 ## Libraries
