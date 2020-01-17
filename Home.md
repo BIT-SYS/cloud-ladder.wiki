@@ -6,7 +6,7 @@
 ### Day 3: GCC Running & Observation
 
 ## Section 2: Front End
-### Day 4: [Language Definition](https://github.com/jiweixing/30-day-compiler/wiki/Language-Definition:-MiniC)
+### Day 4: [Language Specification](https://github.com/jiweixing/30-day-compiler/wiki/Language-Specification:-MiniC)
 ### Day 5: ANTLR Introduction
 ### Day 6: Preprocessing
 ### Day 7: Scanning & Parsing
