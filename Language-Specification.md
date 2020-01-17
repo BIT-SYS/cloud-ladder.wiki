@@ -38,4 +38,9 @@ Include chars and strings insides double quotes.
 ### map
 ### stack
 
+## Multimedia Data Types
+### picture
+### audio
+### video
+
 ## Libraries
