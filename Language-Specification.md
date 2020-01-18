@@ -40,15 +40,15 @@ Include chars and strings insides double quotes.
 
 ## Multimedia Data Types
 ### picture
-`picture pctr = picture.load("http://xxxx")`
+`picture pctr = picture.load("http://xxxx")`  
 `str txt = pctr.getTxt()`
 
 ### audio
-`audio ad = audio.load("d:/xxx")`
+`audio ad = audio.load("d:/xxx")`  
 `str txt = ad.getText()`
 
 ### video
-`video vd = video.load("xxx")`
+`video vd = video.load("xxx")`  
 `list<picture> pctrs = vd.getPictures()`
 
 ## Libraries
