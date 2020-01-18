@@ -49,7 +49,7 @@ Include chars and strings insides double quotes.
 
 ### video
 `video vd = video.load("xxx")`  
-`list<picture> pctrs = vd.getPictures()`  
+`list<picture> pctrs = vd.getPctrs()`  
 `audio ad = video.getAudio()`  
 `str txt = vd.getTxt()`  
 
