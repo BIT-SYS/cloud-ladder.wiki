@@ -39,6 +39,10 @@ Include chars and strings insides double quotes.
 ### stack
 
 ## Multimedia Data Types
+### text
+`text txt = text.load("xxx.txt")`  
+`str s = txt.getStr()`  
+
 ### picture
 `picture pctr = picture.load("http://xxxx")`  
 `str txt = pctr.getTxt()`
