@@ -1,4 +1,4 @@
-# BIT: First Programming Language for Youngsters
+# Cloud Ladder: First Programming Language for beginners in the Era of AI
 
 ## Keywords
 
