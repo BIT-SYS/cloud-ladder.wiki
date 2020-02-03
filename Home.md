@@ -1,12 +1,44 @@
-# Build a Compiler in 30 Days
+# Build a Compiler within 30 Days
 
 ## Section 1: Preliminaries
-### Day 1: Language Introduction
-### Day 2: Compiler Introduction
-### Day 3: GCC Running & Observation
+### **Day 1**: Language Introduction
+* Programming language history
+* Programming language classification
+* Some popular languages: C/C++, Java, Python, Assemble Language
+* Lab. 1: language comparison
+
+### **Day 2**: Compiler Introduction
+* Compiler definition
+* Typical architecture of a compiler
+* How does compiler work
+* GCC/LLVM introduction
+* Python VM introduction
+* Java VM introduction
+* Lab. 2: GCC running and observation
 
 ## Section 2: Front End
-### Day 4: [Language Specification](https://github.com/jiweixing/30-day-compiler/wiki/Language-Specification)
+### **Day 3**: Language Specification
+* Language Specification: take C for example
+
+### **Day 4**: Scanner Implementation
+* Lexeme rules specification : 
+* Lexeme recognization : DFM, NFM
+* Lex introduction
+* Lab. 3 : lex
+
+### **Day 5**: Parser Implementation
+* Syntax rules specification : CFG
+* Program parsing: top-down
+* lab. 4: parser implementation
+
+### **Day 6**: Parser Implementation 2
+* Program parsing: bottom-up
+* lab. 5: Yacc implementation
+
+### **Day 7**: ANTLR
+* ANTLR introduction
+* scanner & parser generation
+
 ### Day 5: ANTLR Introduction
 ### Day 6: Preprocessing
 ### Day 7: Scanning & Parsing
