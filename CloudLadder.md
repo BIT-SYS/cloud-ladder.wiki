@@ -68,7 +68,8 @@ let z = Audio.mixAudioAudio(x,y);
 ```
 let x = audio("data/audio/test.mp3); 
 ```
-此时x中保存的就是wav的音频了。
+此时x中保存的就是wav的音频了。  
+
 9. wavToMp3方法：
 同样支持由wav转mp3，参数为mp3文件的保存路径
 ```
