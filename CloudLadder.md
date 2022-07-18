@@ -14,17 +14,17 @@ CLImage是cloud-ladder中的一种数据类型，可以在程序中使用图片�
     ```
 - 展示图片
     ```
-// 您可以用管道来快速构建应用
-"/path/image" | image | Image.show;
-// 也可以用顺序的方式书写代码
-let img = image("/path/to/image");
-img.show();
+    // 您可以用管道来快速构建应用
+    "/path/image" | image | Image.show;
+    // 也可以用顺序的方式书写代码
+    let img = image("/path/to/image");
+    img.show();
     ```
 ### AI Methods
 - toCaptionText: 为图片生成对应的描述文本
     ```
-let img = image("/path/to/image");
-print(img.toCaptionText());  // 自动生成对图片的描述文本
+    let img = image("/path/to/image");
+    print(img.toCaptionText());  // 自动生成对图片的描述文本
     ```
 ![im2text example](https://user-images.githubusercontent.com/7344146/179494374-0245b5b4-b56d-42f7-bb90-775dfc21828a.jpg)
 对上面的图片，该函数返回值为 "a bird flying in the air over a field of flowers"
