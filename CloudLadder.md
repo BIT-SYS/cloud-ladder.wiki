@@ -10,7 +10,7 @@ CLImage是cloud-ladder中的一种数据类型，可以在程序中使用图片�
 ### Methods
 - 加载图片
     ```
-let img = image("/path/to/image");
+    let img = image("/path/to/image");
     ```
 - 展示图片
     ```
