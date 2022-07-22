@@ -130,6 +130,28 @@ save(y,"data/audio/processed.wav");
 
 ## Text
 ### Introduction
+Text是cloud-ladder中的一种数据类型，可以在程序中使用读入大文本作为数据进行操作，目前支持.docx、.doc、.pdf、.txt格式的大文本。
 ### Methods
+1.文本读入
+在text中,在创建对象时，会对应于文件的后缀名自动识别文本的类型并将文本读出。
+参数为对应的文件位置
+```
+let cltext = text("audio/Test.doc");
+let cltext = text("audio/ctext.docx");
+let cltext = text("audio/WordForTest.pdf");
+```
+2.获取文本
+在text中，可以使用getContent读取对应类型之中存储的文本。
+参数为读取的text类型的数据
+```
+let content = Text.getContent(cltext);
+```
+3.创建词云
+在text中，可以调用createWordCloud创建词云图片，目前支持创建圆形图片，还未设计更改的接口。
+参数为对应的text类型的数据和词云图片存储位置
+```
+Text.createWordCloud(cltext, "D:\\ciyun.png");
+```
 ### AI Methods
 ### Examples
+
