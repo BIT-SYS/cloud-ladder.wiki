@@ -153,5 +153,26 @@ let content = Text.getContent(cltext);
 Text.createWordCloud(cltext, "D:\\ciyun.png");
 ```
 ### AI Methods
+在ai库的使用上，我们在cl基础上构建库aud，调用aud.t2a实现
+```
+aud.t2a(content);
+```
 ### Examples
+import "baidu\\baidu_audio.cl" as aud;
+
+//let cltext = text("audio/Test.pdf");
+let cltext = text("audio/ctext.txt");
+//let cltext = text("audio/WordForTest.pdf");
+
+let content = Text.getContent(cltext);
+Text.createWordCloud(cltext, "D:\\ciyun.png");
+print(content);
+aud.t2a(content)
+    | save("audio/111.mp3")
+    ;
+
+audio("audio/111.mp3")
+    |Audio.play
+    ;
+
 
